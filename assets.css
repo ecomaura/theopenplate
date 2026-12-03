@@ -36,3 +36,5 @@ footer .grid{margin-bottom:24px}small{opacity:.8}
 @media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}#mb{display:block}
 nav ul{display:none;position:absolute;left:0;right:0;top:64px;background:var(--ink);flex-direction:column;padding:12px 20px}nav ul.open{display:flex}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.card:hover{transform:none}}
+
+.brand{display:flex;align-items:center}.logo{display:block;height:52px;width:auto;background:#fff;border-radius:10px;padding:4px 10px}.logo-foot{height:72px;margin-bottom:12px}
